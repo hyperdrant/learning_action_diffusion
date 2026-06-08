@@ -1,0 +1,16 @@
+Device : cuda
+N_train: 50000  |  Epochs: 500  |  Batch: 256
+Params : 1139.5K
+  epoch   50/500  loss = 0.01936
+  epoch  100/500  loss = 0.01820
+  epoch  150/500  loss = 0.01787
+  epoch  200/500  loss = 0.01795
+  epoch  250/500  loss = 0.01734
+  epoch  300/500  loss = 0.01776
+  epoch  350/500  loss = 0.01736
+  epoch  400/500  loss = 0.01758
+  epoch  450/500  loss = 0.01715
+  epoch  500/500  loss = 0.01713
+Saved action_diff.pt
+Saved trajectories.png  (success 6/6)
+Saved loss.png

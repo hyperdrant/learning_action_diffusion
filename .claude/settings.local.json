@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python toy_action_diffusion.py)",
+      "Bash(tee train.log)",
+      "Bash(echo \"PID: $!\")",
+      "Bash(nvidia-smi --query-gpu=utilization.gpu,memory.used,memory.total --format=csv,noheader)",
+      "Bash(awk '{print \"PID:\", $2, \"CPU:\", $3\"%\", \"MEM:\", $4\"%\", \"TIME:\", $10}')"
+    ]
+  }
+}
